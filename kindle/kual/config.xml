@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension>
+	<information>
+		<name>Status screen</name>
+		<version>1.0</version>
+		<id>status-screen</id>
+	</information>
+	<menus>
+		<menu type="json" dynamic="false">menu.json</menu>
+	</menus>
+</extension>
